@@ -1,4 +1,4 @@
-# Browser Games
+# Web Games
 
 A collection of free games that run directly in the browser. Plain HTML/CSS/JS, no build step, no dependencies.
 
